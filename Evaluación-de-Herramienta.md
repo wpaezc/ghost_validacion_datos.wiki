@@ -26,4 +26,3 @@
 - Depende solo de un archivo de configuración.
 - Automatizar para generar multiples reportes al mismo tiempo se nos hizo imposible.
 - Los reportes dependen de estar cambiando constantemente el archivo backstop.json
--
