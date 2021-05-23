@@ -1,11 +1,11 @@
 ## Descripción de estrategias usadas
 
-### Estrategia con escenario aleatorio(32)
+### Estrategia con escenario aleatorio (32 escanarios)
 
 * Para los escenarios con _playwright_ se hizo uso de la libreria **[faker.js](https://github.com/marak/Faker.js/)**
 * Para kraken-mobile se hizo uso del fake data que provee: $name, $number, $email
 
-### Estrategia con pool de datos a-priori(130 escenarios)
+### Estrategia con pool de datos a-priori (155 escenarios)
 
 * El pool de datos se generó con la herramienta [Mockaroo](https://www.mockaroo.com/) y algunos datos de forma manual en base a la experiencia que tenemos con el uso del aplicativo. 
 
